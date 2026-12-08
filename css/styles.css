@@ -240,3 +240,27 @@ html{overflow-x:hidden}
 .shoe .add{white-space:nowrap}
 .shoe .add svg,.see-more svg{flex-shrink:0;width:26px;height:10px}
 .login__bg-text{bottom:-3.2vw;opacity:.22}
+
+/* ---------- tighter spacing (less empty white) ---------- */
+.hero{padding:1.4rem 0 .4rem}
+.hero__lede{margin:1rem 0 1rem}
+.hero__pillwrap{margin-top:1.6rem}
+.marquee{margin-top:1.4rem;padding:1.1rem 0}
+.section-head{margin:2.6rem 0 1.6rem}
+.brand-grid{gap:1.8rem 1.6rem}
+.brand-card:nth-child(4n+2),.brand-card:nth-child(4n+4){margin-top:1.4rem}
+.band{margin-top:3rem;padding:3rem 0}
+.band__img{margin-top:-5rem}
+.explore{padding:3rem 0 1.5rem}
+.explore__big{margin-top:-3rem}
+.stack{margin:1rem auto}
+.footer{padding:3rem 0 2rem}.footer__brand{margin-bottom:1.8rem}
+.login__form-wrap{padding:.5rem 0 1.5rem}
+.login__title{margin:.8rem 0 .6rem}
+.login__sub{margin-bottom:1.1rem}
+.field{margin-bottom:.7rem}
+.bhero{padding:1.6rem 0 0}.crumbs{margin-bottom:1rem}
+.bbig{margin-top:1.2rem}
+.toolbar{margin:1.8rem 0 1.4rem}
+.shoe-grid{gap:2rem 1.8rem}
+.bagpage{padding:2rem 0 3rem}
