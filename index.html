@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOLE — Sign in</title>
+<link rel="preload" href="assets/fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="login">
+  <div class="login__bg-text" aria-hidden="true"><span class="outline-text" id="bgText">Sole Sole</span></div>
+
+  <section class="login__left">
+    <a class="logo" href="index.html">S<i>O</i>LE</a>
+    <div class="login__form-wrap">
+      <span class="tag" id="tag">Member<br>Exclusive Sale<br>One More day</span>
+      <h1 class="login__title" id="title">Step into<br>your next <em>pair.</em></h1>
+      <p class="login__sub" id="sub">Sign in to browse twenty iconic footwear houses — from court classics to trail-ready tech.</p>
+      <form id="form" novalidate>
+        <div class="field" id="fEmail"><label for="email">Email</label><input id="email" type="email" autocomplete="username" placeholder="you@example.com"><div class="err" aria-live="polite"></div></div>
+        <div class="field" id="fPw"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" placeholder="At least 6 characters"><button class="pw-toggle" type="button" id="toggle">Show</button><div class="err" aria-live="polite"></div></div>
+        <div class="form-err" id="formErr" role="alert"></div>
+        <button class="btn-black" type="submit" id="submit">Sign in</button>
+        <p class="demo">Demo access — use <b id="fill">demo@sole.com / sole123</b> or any valid email with a 6+ character password.</p>
+      </form>
+    </div>
+  </section>
+
+  <aside class="login__right" aria-hidden="true">
+    <div class="login__star" id="star"></div>
+    <div class="arch" id="arch"><img id="archImg" alt=""></div>
+    <div class="login__corner"></div>
+    <div class="login__pill" id="pill"><img id="pillImg" alt=""></div>
+    <div class="login__badge" id="badge">New season<br><b>20 brands. One door.</b></div>
+  </aside>
+</main>
+<div class="curtain" id="curtain"><span>Welcome in.</span></div>
+
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/login.js"></script>
+</body>
+</html>

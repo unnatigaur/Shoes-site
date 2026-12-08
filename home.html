@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOLE — Brands</title>
+<link rel="stylesheet" href="css/styles.css">
+<script>if(!sessionStorage.getItem("sole_user"))location.replace("index.html")</script>
+</head>
+<body>
+<main>
+  <section class="hero"><div class="wrap hero__grid">
+    <div>
+      <span class="tag">Member<br>Exclusive Sale<br>One More day</span>
+      <h1 class="hero__title" id="hTitle">Twenty brands.<br>One <span class="outline-text">stride.</span></h1>
+      <div class="hero__row">
+        <div>
+          <p class="hero__lede">From heritage court icons to featherweight trail tech — pick a house and walk through every pair it makes.</p>
+          <a class="see-more" href="#brands">Browse all brands <span id="arrowA"></span></a>
+        </div>
+      </div>
+      <div class="hero__pillwrap" id="hPillWrap"><div class="hero__pill"><img id="hPill" alt=""></div></div>
+    </div>
+    <div class="hero__art">
+      <div class="star" id="hStar"></div>
+      <div class="arch"><img id="hArch" alt="Sneakers on display"></div>
+    </div>
+  </div></section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee__track outline-text" id="mq"></div></div>
+
+  <section class="wrap" id="brands">
+    <div class="section-head"><h2>Shop by brand</h2><p id="count">20 brands · tap a card to see every pair.</p></div>
+    <div class="brand-grid" id="grid"></div>
+  </section>
+
+  <section class="band" id="sale"><div class="wrap band__in">
+    <div class="band__text frame frame--inv"><h3 id="bandTitle"></h3><p id="bandText"></p><a class="see-more" id="bandLink" href="#">See More <span class="ar"></span></a></div>
+    <div class="band__img frame frame--inv"><img id="bandImg" alt=""></div>
+  </div></section>
+
+  <section class="explore" id="explore"><div class="wrap">
+    <div class="explore__grid">
+      <div><h2>Explore more<br>from every house</h2><p>Various versions have evolved over the years, sometimes by accident, sometimes on purpose.</p><a class="see-more" href="#brands">See More <span class="ar"></span></a></div>
+      <div class="stack" id="stack"><div class="stack__a"></div><div class="stack__b"><img id="stB" alt=""></div><div class="stack__c"><img id="stC" alt=""></div></div>
+    </div>
+  </div><div class="explore__big outline-text" id="exBig">Aire Sole Aire</div></section>
+</main>
+
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
