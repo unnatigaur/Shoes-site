@@ -1,0 +1,112 @@
+/* Admin screens (owner + manager) and stock UI — same editorial palette, denser layout. */
+.demo{margin-top:1.2rem}
+.demo__h{font-size:.72rem;display:block;margin-bottom:.5rem;cursor:default;border:0}
+.demo__h small{font-weight:400;color:#777}
+.cred{display:flex;gap:.5rem;align-items:baseline;width:100%;text-align:left;font-size:.66rem;padding:.35rem .5rem;border-left:2px solid transparent;color:#333;transition:.2s}
+.cred:hover{border-color:var(--ink);background:var(--grey-2)}
+.cred i{font-style:normal;font-weight:600;min-width:4.4rem;font-family:var(--serif)}
+.cred em{margin-left:auto;font-style:normal;color:#888}
+.demo small{display:block;margin-top:.5rem;font-size:.62rem;color:#777;line-height:1.5}
+
+.nav--admin .nav__in{gap:1rem}
+.role-badge{font-size:.62rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:#fff;padding:.3rem .6rem}
+.nav__sub{font-size:.68rem;color:#555}
+.storepick{display:flex;align-items:center;gap:.4rem;border:1px solid var(--ink);padding:.25rem .6rem}
+.storepick svg{width:15px;height:15px}
+.storepick select{border:0;background:none;font:inherit;font-size:.7rem;font-weight:500;outline:0;cursor:pointer}
+
+.admin{padding:2.4rem 0 5rem}
+.admin h1{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,4vw,3rem);line-height:1.1}
+.admin__lede{font-size:.78rem;color:#555;margin:.5rem 0 1.6rem;max-width:62ch;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.4rem 0 2rem}
+.stat{border-left:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:1rem 1.1rem}
+.stat b{display:block;font-family:var(--serif);font-size:2rem}
+.stat span{font-size:.62rem;letter-spacing:.07em;text-transform:uppercase;color:#666}
+.stat.warn b{color:#b45309}.stat.bad b{color:#c0141c}
+.panel{border:1px solid var(--ink);padding:1.4rem;margin-bottom:1.6rem;background:#fff}
+.panel h2{font-family:var(--serif);font-weight:600;font-size:1.4rem;margin-bottom:1rem}
+.panel h2 small{font-family:var(--sans);font-size:.66rem;font-weight:400;color:#666;margin-left:.6rem}
+.grid2{display:grid;grid-template-columns:1fr 1.4fr;gap:1.6rem;align-items:start}
+.form-row{display:grid;gap:.9rem}
+.form-row label,.flabel{font-size:.62rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:#444;display:block;margin-bottom:.3rem}
+.ctl{width:100%;border:1px solid #bbb;background:#fff;padding:.6rem .7rem;font:inherit;font-size:.8rem;outline:0;border-radius:0}
+.ctl:focus{border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.checks{display:flex;flex-wrap:wrap;gap:.4rem}
+.checks label{display:inline-flex;gap:.35rem;align-items:center;font-size:.72rem;letter-spacing:0;text-transform:none;font-weight:400;border:1px solid #bbb;padding:.3rem .6rem;cursor:pointer;margin:0}
+.checks label:has(input:checked){background:var(--ink);color:#fff;border-color:var(--ink)}
+.checks input{accent-color:#fff}
+.btn{font-size:.74rem;font-weight:500;border:1px solid var(--ink);padding:.6rem 1.1rem;transition:.2s;white-space:nowrap}
+.btn:hover:not(:disabled){background:var(--ink);color:#fff}
+.btn--solid{background:var(--ink);color:#fff}.btn--solid:hover:not(:disabled){background:#333}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.btn--danger{border-color:#c0141c;color:#c0141c}.btn--danger:hover:not(:disabled){background:#c0141c;color:#fff}
+.msg{font-size:.74rem;min-height:1.2em;margin-top:.6rem}
+.msg.ok{color:#146c2e}.msg.bad{color:#c0141c}
+.tbl{width:100%;border-collapse:collapse;font-size:.74rem}
+.tbl th{text-align:left;font-size:.6rem;letter-spacing:.07em;text-transform:uppercase;color:#666;font-weight:500;padding:.5rem .6rem;border-bottom:1px solid var(--ink);white-space:nowrap;position:sticky;top:0;background:#fff;z-index:2}
+.tbl td{padding:.55rem .6rem;border-bottom:1px solid #e4e0d9;vertical-align:middle}
+.tbl tr:hover td{background:#faf8f5}
+.pill{display:inline-flex;align-items:center;gap:.3rem;font-size:.64rem;border:1px solid #bbb;padding:.15rem .5rem;margin:.1rem .2rem .1rem 0}
+.pill button{font-size:.8rem;line-height:1;color:#c0141c}
+.pill.off{opacity:.5}
+.tag-active{color:#146c2e}.tag-off{color:#c0141c}
+.empty{padding:1.6rem;text-align:center;font-size:.78rem;color:#666}
+.tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.2rem}
+
+/* manager grid */
+.mbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:end;margin-bottom:1rem}
+.mbar > div{min-width:130px;flex:1 1 130px}
+.mbar .grow{flex:2 1 200px}
+.savebar{position:sticky;bottom:0;z-index:20;background:var(--ink);color:#fff;display:flex;gap:.8rem;align-items:center;padding:.8rem 1.1rem;margin-top:1rem;flex-wrap:wrap}
+.savebar .btn{border-color:#fff;color:#fff}.savebar .btn:hover:not(:disabled){background:#fff;color:var(--ink)}
+.savebar .btn--solid{background:#fff;color:var(--ink)}
+.savebar span{font-size:.78rem}
+.bulk{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;background:var(--grey-2);padding:.7rem .9rem;margin-bottom:1rem}
+.bulk .ctl{width:auto}
+.bulk b{font-size:.72rem}
+.gridwrap{overflow:auto;max-height:68vh;border:1px solid #d9d4c9}
+.sg-cell{width:62px;text-align:center}
+.qty{width:54px;text-align:center;border:1px solid #bbb;padding:.35rem .2rem;font:inherit;font-size:.78rem;border-radius:0;background:#fff}
+.qty:focus{outline:2px solid var(--ink);outline-offset:-1px}
+.qty.dirty{background:#fff4c2;border-color:#b45309;font-weight:600}
+.qty.bad{border-color:#c0141c;background:#fde8e8}
+.qty[readonly]{background:transparent;border-color:transparent;font-weight:500}
+.q0{color:#c0141c}.q1{color:#b45309}
+.thumb{width:46px;height:38px;object-fit:cover;background:var(--grey-2);display:block}
+.cellname{display:flex;gap:.7rem;align-items:center;min-width:220px}
+.cellname b{font-weight:500;display:block;font-size:.76rem}
+.cellname span{font-size:.62rem;color:#666}
+.log li{list-style:none;font-size:.72rem;padding:.45rem 0;border-bottom:1px solid #e4e0d9;display:flex;gap:.6rem;flex-wrap:wrap}
+.log time{color:#777;min-width:9rem}
+
+/* customer stock UI */
+.badge{font-size:.58rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:.2rem .5rem}
+.badge.in{background:#e6f4ea;color:#146c2e}.badge.low{background:#fff4c2;color:#8a5200}.badge.out{background:#fde8e8;color:#c0141c}
+.shoe__stock{display:flex;justify-content:center;align-items:center;gap:.5rem;flex-wrap:wrap;margin:.2rem 0 .6rem;font-size:.62rem;color:#666}
+.sizes{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem;margin:.4rem 0 .9rem}
+.size{min-width:34px;font-size:.66rem;border:1px solid var(--ink);padding:.3rem .45rem;transition:.2s}
+.size:hover:not(:disabled){background:var(--grey-2)}
+.size.on{background:var(--ink);color:#fff}
+.size:disabled{border-color:#ccc;color:#bbb;text-decoration:line-through;cursor:not-allowed}
+.shoe.sold .shoe__img img{filter:grayscale(1) opacity(.55)}
+.shoe .add:disabled{opacity:.35;cursor:not-allowed;border-color:#999}
+.sold-stamp{position:absolute;inset:auto 0 .8rem 0;text-align:center;font-family:var(--serif);font-size:1.1rem;letter-spacing:.2em;text-transform:uppercase}
+
+/* bag / orders */
+.bagpage{padding:3rem 0 6rem;max-width:860px}
+.bagpage h1{font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);margin-bottom:1.6rem}
+.line{display:grid;grid-template-columns:70px 1fr auto auto;gap:1rem;align-items:center;padding:1rem 0;border-bottom:1px solid #ddd}
+.line img{width:70px;height:58px;object-fit:cover;background:var(--grey-2)}
+.line b{font-weight:500;font-size:.82rem;display:block}.line span{font-size:.68rem;color:#666}
+.totalrow{display:flex;justify-content:space-between;font-family:var(--serif);font-size:1.5rem;margin:1.4rem 0}
+
+@media(max-width:900px){
+  .cards{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}
+  .nav__sub{display:none}.storepick select{max-width:92px}
+}
+@media(max-width:560px){
+  .line{grid-template-columns:56px 1fr auto}.line img{width:56px;height:48px}.line .rm{grid-column:3}
+  .nav--admin .who{display:none}
+  .nav--admin .logout{font-size:.6rem;padding:.35rem .5rem}
+}
+@media(max-width:560px){.nav--admin .nav__in{flex-wrap:wrap;gap:.6rem}.nav--admin .nav__tools{margin-left:auto}.role-badge{white-space:nowrap}}

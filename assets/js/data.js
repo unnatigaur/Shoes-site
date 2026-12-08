@@ -18,7 +18,8 @@ window.BRANDS = [
      "#2b4c9b"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/nike/01.svg"
+    "img": "assets/img/nike/01.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "nike-2",
@@ -31,7 +32,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/nike/02.svg"
+    "img": "assets/img/nike/02.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "nike-3",
@@ -44,7 +46,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/nike/03.svg"
+    "img": "assets/img/nike/03.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "nike-4",
@@ -57,7 +60,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/nike/04.svg"
+    "img": "assets/img/nike/04.svg",
+    "category": "Running"
    },
    {
     "id": "nike-5",
@@ -70,7 +74,8 @@ window.BRANDS = [
      "#e9d8a6"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/nike/05.svg"
+    "img": "assets/img/nike/05.svg",
+    "category": "Basketball"
    },
    {
     "id": "nike-6",
@@ -83,7 +88,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/nike/06.svg"
+    "img": "assets/img/nike/06.svg",
+    "category": "Running"
    }
   ]
  },
@@ -105,7 +111,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/jordan/01.svg"
+    "img": "assets/img/jordan/01.svg",
+    "category": "Basketball"
    },
    {
     "id": "jordan-2",
@@ -118,7 +125,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/jordan/02.svg"
+    "img": "assets/img/jordan/02.svg",
+    "category": "Basketball"
    },
    {
     "id": "jordan-3",
@@ -131,7 +139,8 @@ window.BRANDS = [
      "#2b4c9b"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/jordan/03.svg"
+    "img": "assets/img/jordan/03.svg",
+    "category": "Basketball"
    },
    {
     "id": "jordan-4",
@@ -144,7 +153,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/jordan/04.svg"
+    "img": "assets/img/jordan/04.svg",
+    "category": "Basketball"
    },
    {
     "id": "jordan-5",
@@ -157,7 +167,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/jordan/05.svg"
+    "img": "assets/img/jordan/05.svg",
+    "category": "Basketball"
    },
    {
     "id": "jordan-6",
@@ -170,7 +181,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/jordan/06.svg"
+    "img": "assets/img/jordan/06.svg",
+    "category": "Basketball"
    }
   ]
  },
@@ -192,7 +204,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/adidas/01.svg"
+    "img": "assets/img/adidas/01.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "adidas-2",
@@ -205,7 +218,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/adidas/02.svg"
+    "img": "assets/img/adidas/02.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "adidas-3",
@@ -218,7 +232,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/adidas/03.svg"
+    "img": "assets/img/adidas/03.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "adidas-4",
@@ -231,7 +246,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/adidas/04.svg"
+    "img": "assets/img/adidas/04.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "adidas-5",
@@ -244,7 +260,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/adidas/05.svg"
+    "img": "assets/img/adidas/05.svg",
+    "category": "Running"
    },
    {
     "id": "adidas-6",
@@ -257,7 +274,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/adidas/06.svg"
+    "img": "assets/img/adidas/06.svg",
+    "category": "Lifestyle"
    }
   ]
  },
@@ -279,7 +297,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/puma/01.svg"
+    "img": "assets/img/puma/01.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "puma-2",
@@ -292,7 +311,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/puma/02.svg"
+    "img": "assets/img/puma/02.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "puma-3",
@@ -305,7 +325,8 @@ window.BRANDS = [
      "#35c2c6"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/puma/03.svg"
+    "img": "assets/img/puma/03.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "puma-4",
@@ -318,7 +339,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/puma/04.svg"
+    "img": "assets/img/puma/04.svg",
+    "category": "Running"
    },
    {
     "id": "puma-5",
@@ -331,7 +353,8 @@ window.BRANDS = [
      "#35c2c6"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/puma/05.svg"
+    "img": "assets/img/puma/05.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "puma-6",
@@ -344,7 +367,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/puma/06.svg"
+    "img": "assets/img/puma/06.svg",
+    "category": "Running"
    }
   ]
  },
@@ -366,7 +390,8 @@ window.BRANDS = [
      "#e9d8a6"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/new-balance/01.svg"
+    "img": "assets/img/new-balance/01.svg",
+    "category": "Running"
    },
    {
     "id": "new-balance-2",
@@ -379,7 +404,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/new-balance/02.svg"
+    "img": "assets/img/new-balance/02.svg",
+    "category": "Running"
    },
    {
     "id": "new-balance-3",
@@ -392,7 +418,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/new-balance/03.svg"
+    "img": "assets/img/new-balance/03.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "new-balance-4",
@@ -405,7 +432,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/new-balance/04.svg"
+    "img": "assets/img/new-balance/04.svg",
+    "category": "Running"
    },
    {
     "id": "new-balance-5",
@@ -418,7 +446,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/new-balance/05.svg"
+    "img": "assets/img/new-balance/05.svg",
+    "category": "Running"
    },
    {
     "id": "new-balance-6",
@@ -431,7 +460,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/new-balance/06.svg"
+    "img": "assets/img/new-balance/06.svg",
+    "category": "Running"
    }
   ]
  },
@@ -453,7 +483,8 @@ window.BRANDS = [
      "#e9d8a6"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/converse/01.svg"
+    "img": "assets/img/converse/01.svg",
+    "category": "Basketball"
    },
    {
     "id": "converse-2",
@@ -466,7 +497,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/converse/02.svg"
+    "img": "assets/img/converse/02.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "converse-3",
@@ -479,7 +511,8 @@ window.BRANDS = [
      "#35c2c6"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/converse/03.svg"
+    "img": "assets/img/converse/03.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "converse-4",
@@ -492,7 +525,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/converse/04.svg"
+    "img": "assets/img/converse/04.svg",
+    "category": "Boots"
    },
    {
     "id": "converse-5",
@@ -505,7 +539,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/converse/05.svg"
+    "img": "assets/img/converse/05.svg",
+    "category": "Basketball"
    },
    {
     "id": "converse-6",
@@ -518,7 +553,8 @@ window.BRANDS = [
      "#35c2c6"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/converse/06.svg"
+    "img": "assets/img/converse/06.svg",
+    "category": "Basketball"
    }
   ]
  },
@@ -540,7 +576,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/vans/01.svg"
+    "img": "assets/img/vans/01.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "vans-2",
@@ -553,7 +590,8 @@ window.BRANDS = [
      "#2b4c9b"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/vans/02.svg"
+    "img": "assets/img/vans/02.svg",
+    "category": "Basketball"
    },
    {
     "id": "vans-3",
@@ -566,7 +604,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/vans/03.svg"
+    "img": "assets/img/vans/03.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "vans-4",
@@ -579,7 +618,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/vans/04.svg"
+    "img": "assets/img/vans/04.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "vans-5",
@@ -592,7 +632,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/vans/05.svg"
+    "img": "assets/img/vans/05.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "vans-6",
@@ -605,7 +646,8 @@ window.BRANDS = [
      "#2b4c9b"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/vans/06.svg"
+    "img": "assets/img/vans/06.svg",
+    "category": "Basketball"
    }
   ]
  },
@@ -627,7 +669,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/reebok/01.svg"
+    "img": "assets/img/reebok/01.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "reebok-2",
@@ -640,7 +683,8 @@ window.BRANDS = [
      "#e9d8a6"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/reebok/02.svg"
+    "img": "assets/img/reebok/02.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "reebok-3",
@@ -653,7 +697,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/reebok/03.svg"
+    "img": "assets/img/reebok/03.svg",
+    "category": "Running"
    },
    {
     "id": "reebok-4",
@@ -666,7 +711,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/reebok/04.svg"
+    "img": "assets/img/reebok/04.svg",
+    "category": "Basketball"
    },
    {
     "id": "reebok-5",
@@ -679,7 +725,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/reebok/05.svg"
+    "img": "assets/img/reebok/05.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "reebok-6",
@@ -692,7 +739,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/reebok/06.svg"
+    "img": "assets/img/reebok/06.svg",
+    "category": "Running"
    }
   ]
  },
@@ -714,7 +762,8 @@ window.BRANDS = [
      "#2b4c9b"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/asics/01.svg"
+    "img": "assets/img/asics/01.svg",
+    "category": "Running"
    },
    {
     "id": "asics-2",
@@ -727,7 +776,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/asics/02.svg"
+    "img": "assets/img/asics/02.svg",
+    "category": "Running"
    },
    {
     "id": "asics-3",
@@ -740,7 +790,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/asics/03.svg"
+    "img": "assets/img/asics/03.svg",
+    "category": "Running"
    },
    {
     "id": "asics-4",
@@ -753,7 +804,8 @@ window.BRANDS = [
      "#35c2c6"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/asics/04.svg"
+    "img": "assets/img/asics/04.svg",
+    "category": "Running"
    },
    {
     "id": "asics-5",
@@ -766,7 +818,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/asics/05.svg"
+    "img": "assets/img/asics/05.svg",
+    "category": "Running"
    },
    {
     "id": "asics-6",
@@ -779,7 +832,8 @@ window.BRANDS = [
      "#e9d8a6"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/asics/06.svg"
+    "img": "assets/img/asics/06.svg",
+    "category": "Running"
    }
   ]
  },
@@ -801,7 +855,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/skechers/01.svg"
+    "img": "assets/img/skechers/01.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "skechers-2",
@@ -814,7 +869,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/skechers/02.svg"
+    "img": "assets/img/skechers/02.svg",
+    "category": "Running"
    },
    {
     "id": "skechers-3",
@@ -827,7 +883,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/skechers/03.svg"
+    "img": "assets/img/skechers/03.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "skechers-4",
@@ -840,7 +897,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/skechers/04.svg"
+    "img": "assets/img/skechers/04.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "skechers-5",
@@ -853,7 +911,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/skechers/05.svg"
+    "img": "assets/img/skechers/05.svg",
+    "category": "Running"
    },
    {
     "id": "skechers-6",
@@ -866,7 +925,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/skechers/06.svg"
+    "img": "assets/img/skechers/06.svg",
+    "category": "Lifestyle"
    }
   ]
  },
@@ -888,7 +948,8 @@ window.BRANDS = [
      "#e9d8a6"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/under-armour/01.svg"
+    "img": "assets/img/under-armour/01.svg",
+    "category": "Basketball"
    },
    {
     "id": "under-armour-2",
@@ -901,7 +962,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/under-armour/02.svg"
+    "img": "assets/img/under-armour/02.svg",
+    "category": "Running"
    },
    {
     "id": "under-armour-3",
@@ -914,7 +976,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/under-armour/03.svg"
+    "img": "assets/img/under-armour/03.svg",
+    "category": "Running"
    },
    {
     "id": "under-armour-4",
@@ -927,7 +990,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/under-armour/04.svg"
+    "img": "assets/img/under-armour/04.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "under-armour-5",
@@ -940,7 +1004,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/under-armour/05.svg"
+    "img": "assets/img/under-armour/05.svg",
+    "category": "Running"
    },
    {
     "id": "under-armour-6",
@@ -953,7 +1018,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/under-armour/06.svg"
+    "img": "assets/img/under-armour/06.svg",
+    "category": "Basketball"
    }
   ]
  },
@@ -975,7 +1041,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/fila/01.svg"
+    "img": "assets/img/fila/01.svg",
+    "category": "Running"
    },
    {
     "id": "fila-2",
@@ -988,7 +1055,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/fila/02.svg"
+    "img": "assets/img/fila/02.svg",
+    "category": "Running"
    },
    {
     "id": "fila-3",
@@ -1001,7 +1069,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/fila/03.svg"
+    "img": "assets/img/fila/03.svg",
+    "category": "Basketball"
    },
    {
     "id": "fila-4",
@@ -1014,7 +1083,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/fila/04.svg"
+    "img": "assets/img/fila/04.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "fila-5",
@@ -1027,7 +1097,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/fila/05.svg"
+    "img": "assets/img/fila/05.svg",
+    "category": "Running"
    },
    {
     "id": "fila-6",
@@ -1040,7 +1111,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/fila/06.svg"
+    "img": "assets/img/fila/06.svg",
+    "category": "Running"
    }
   ]
  },
@@ -1062,7 +1134,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/crocs/01.svg"
+    "img": "assets/img/crocs/01.svg",
+    "category": "Sandals & Clogs"
    },
    {
     "id": "crocs-2",
@@ -1075,7 +1148,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/crocs/02.svg"
+    "img": "assets/img/crocs/02.svg",
+    "category": "Sandals & Clogs"
    },
    {
     "id": "crocs-3",
@@ -1088,7 +1162,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/crocs/03.svg"
+    "img": "assets/img/crocs/03.svg",
+    "category": "Sandals & Clogs"
    },
    {
     "id": "crocs-4",
@@ -1101,7 +1176,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/crocs/04.svg"
+    "img": "assets/img/crocs/04.svg",
+    "category": "Sandals & Clogs"
    },
    {
     "id": "crocs-5",
@@ -1114,7 +1190,8 @@ window.BRANDS = [
      "#35c2c6"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/crocs/05.svg"
+    "img": "assets/img/crocs/05.svg",
+    "category": "Sandals & Clogs"
    },
    {
     "id": "crocs-6",
@@ -1127,7 +1204,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/crocs/06.svg"
+    "img": "assets/img/crocs/06.svg",
+    "category": "Sandals & Clogs"
    }
   ]
  },
@@ -1149,7 +1227,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/timberland/01.svg"
+    "img": "assets/img/timberland/01.svg",
+    "category": "Boots"
    },
    {
     "id": "timberland-2",
@@ -1162,7 +1241,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/timberland/02.svg"
+    "img": "assets/img/timberland/02.svg",
+    "category": "Boots"
    },
    {
     "id": "timberland-3",
@@ -1175,7 +1255,8 @@ window.BRANDS = [
      "#35c2c6"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/timberland/03.svg"
+    "img": "assets/img/timberland/03.svg",
+    "category": "Boots"
    },
    {
     "id": "timberland-4",
@@ -1188,7 +1269,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/timberland/04.svg"
+    "img": "assets/img/timberland/04.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "timberland-5",
@@ -1201,7 +1283,8 @@ window.BRANDS = [
      "#2b4c9b"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/timberland/05.svg"
+    "img": "assets/img/timberland/05.svg",
+    "category": "Running"
    },
    {
     "id": "timberland-6",
@@ -1214,7 +1297,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/timberland/06.svg"
+    "img": "assets/img/timberland/06.svg",
+    "category": "Boots"
    }
   ]
  },
@@ -1236,7 +1320,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/dr-martens/01.svg"
+    "img": "assets/img/dr-martens/01.svg",
+    "category": "Boots"
    },
    {
     "id": "dr-martens-2",
@@ -1249,7 +1334,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/dr-martens/02.svg"
+    "img": "assets/img/dr-martens/02.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "dr-martens-3",
@@ -1262,7 +1348,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/dr-martens/03.svg"
+    "img": "assets/img/dr-martens/03.svg",
+    "category": "Boots"
    },
    {
     "id": "dr-martens-4",
@@ -1275,7 +1362,8 @@ window.BRANDS = [
      "#e9d8a6"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/dr-martens/04.svg"
+    "img": "assets/img/dr-martens/04.svg",
+    "category": "Boots"
    },
    {
     "id": "dr-martens-5",
@@ -1288,7 +1376,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/dr-martens/05.svg"
+    "img": "assets/img/dr-martens/05.svg",
+    "category": "Boots"
    },
    {
     "id": "dr-martens-6",
@@ -1301,7 +1390,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/dr-martens/06.svg"
+    "img": "assets/img/dr-martens/06.svg",
+    "category": "Boots"
    }
   ]
  },
@@ -1323,7 +1413,8 @@ window.BRANDS = [
      "#2b4c9b"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/clarks/01.svg"
+    "img": "assets/img/clarks/01.svg",
+    "category": "Boots"
    },
    {
     "id": "clarks-2",
@@ -1336,7 +1427,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/clarks/02.svg"
+    "img": "assets/img/clarks/02.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "clarks-3",
@@ -1349,7 +1441,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/clarks/03.svg"
+    "img": "assets/img/clarks/03.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "clarks-4",
@@ -1362,7 +1455,8 @@ window.BRANDS = [
      "#2b4c9b"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/clarks/04.svg"
+    "img": "assets/img/clarks/04.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "clarks-5",
@@ -1375,7 +1469,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/clarks/05.svg"
+    "img": "assets/img/clarks/05.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "clarks-6",
@@ -1388,7 +1483,8 @@ window.BRANDS = [
      "#35c2c6"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/clarks/06.svg"
+    "img": "assets/img/clarks/06.svg",
+    "category": "Boots"
    }
   ]
  },
@@ -1410,7 +1506,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/hoka/01.svg"
+    "img": "assets/img/hoka/01.svg",
+    "category": "Running"
    },
    {
     "id": "hoka-2",
@@ -1423,7 +1520,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/hoka/02.svg"
+    "img": "assets/img/hoka/02.svg",
+    "category": "Running"
    },
    {
     "id": "hoka-3",
@@ -1436,7 +1534,8 @@ window.BRANDS = [
      "#e9d8a6"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/hoka/03.svg"
+    "img": "assets/img/hoka/03.svg",
+    "category": "Running"
    },
    {
     "id": "hoka-4",
@@ -1449,7 +1548,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/hoka/04.svg"
+    "img": "assets/img/hoka/04.svg",
+    "category": "Running"
    },
    {
     "id": "hoka-5",
@@ -1462,7 +1562,8 @@ window.BRANDS = [
      "#e9d8a6"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/hoka/05.svg"
+    "img": "assets/img/hoka/05.svg",
+    "category": "Running"
    },
    {
     "id": "hoka-6",
@@ -1475,7 +1576,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/hoka/06.svg"
+    "img": "assets/img/hoka/06.svg",
+    "category": "Running"
    }
   ]
  },
@@ -1497,7 +1599,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/on/01.svg"
+    "img": "assets/img/on/01.svg",
+    "category": "Running"
    },
    {
     "id": "on-2",
@@ -1510,7 +1613,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/on/02.svg"
+    "img": "assets/img/on/02.svg",
+    "category": "Running"
    },
    {
     "id": "on-3",
@@ -1523,7 +1627,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/on/03.svg"
+    "img": "assets/img/on/03.svg",
+    "category": "Running"
    },
    {
     "id": "on-4",
@@ -1536,7 +1641,8 @@ window.BRANDS = [
      "#2b4c9b"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/on/04.svg"
+    "img": "assets/img/on/04.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "on-5",
@@ -1549,7 +1655,8 @@ window.BRANDS = [
      "#2b4c9b"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/on/05.svg"
+    "img": "assets/img/on/05.svg",
+    "category": "Running"
    },
    {
     "id": "on-6",
@@ -1562,7 +1669,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/on/06.svg"
+    "img": "assets/img/on/06.svg",
+    "category": "Running"
    }
   ]
  },
@@ -1584,7 +1692,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "Cushioned, durable and made to be worn hard.",
-    "img": "assets/img/saucony/01.svg"
+    "img": "assets/img/saucony/01.svg",
+    "category": "Running"
    },
    {
     "id": "saucony-2",
@@ -1597,7 +1706,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/saucony/02.svg"
+    "img": "assets/img/saucony/02.svg",
+    "category": "Lifestyle"
    },
    {
     "id": "saucony-3",
@@ -1610,7 +1720,8 @@ window.BRANDS = [
      "#f4f1ea"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/saucony/03.svg"
+    "img": "assets/img/saucony/03.svg",
+    "category": "Running"
    },
    {
     "id": "saucony-4",
@@ -1623,7 +1734,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Lightweight feel for all-day wear.",
-    "img": "assets/img/saucony/04.svg"
+    "img": "assets/img/saucony/04.svg",
+    "category": "Running"
    },
    {
     "id": "saucony-5",
@@ -1636,7 +1748,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/saucony/05.svg"
+    "img": "assets/img/saucony/05.svg",
+    "category": "Running"
    },
    {
     "id": "saucony-6",
@@ -1649,7 +1762,8 @@ window.BRANDS = [
      "#c8102e"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/saucony/06.svg"
+    "img": "assets/img/saucony/06.svg",
+    "category": "Running"
    }
   ]
  },
@@ -1671,7 +1785,8 @@ window.BRANDS = [
      "#35c2c6"
     ],
     "desc": "A statement colourway that's easy to style.",
-    "img": "assets/img/salomon/01.svg"
+    "img": "assets/img/salomon/01.svg",
+    "category": "Running"
    },
    {
     "id": "salomon-2",
@@ -1684,7 +1799,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/salomon/02.svg"
+    "img": "assets/img/salomon/02.svg",
+    "category": "Running"
    },
    {
     "id": "salomon-3",
@@ -1697,7 +1813,8 @@ window.BRANDS = [
      "#e9d8a6"
     ],
     "desc": "Heritage styling, modern comfort.",
-    "img": "assets/img/salomon/03.svg"
+    "img": "assets/img/salomon/03.svg",
+    "category": "Running"
    },
    {
     "id": "salomon-4",
@@ -1710,7 +1827,8 @@ window.BRANDS = [
      "#1d1d1f"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/salomon/04.svg"
+    "img": "assets/img/salomon/04.svg",
+    "category": "Running"
    },
    {
     "id": "salomon-5",
@@ -1723,7 +1841,8 @@ window.BRANDS = [
      "#e9b44c"
     ],
     "desc": "Breathable upper with a grippy outsole.",
-    "img": "assets/img/salomon/05.svg"
+    "img": "assets/img/salomon/05.svg",
+    "category": "Running"
    },
    {
     "id": "salomon-6",
@@ -1736,7 +1855,8 @@ window.BRANDS = [
      "#ff5a36"
     ],
     "desc": "A clean silhouette that pairs with everything.",
-    "img": "assets/img/salomon/06.svg"
+    "img": "assets/img/salomon/06.svg",
+    "category": "Boots"
    }
   ]
  }

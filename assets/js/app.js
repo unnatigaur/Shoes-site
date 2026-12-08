@@ -3,14 +3,25 @@
   const KEY = "sole_user", BAG = "sole_bag";
   const App = (window.App = {});
 
-  App.user = () => { try { return JSON.parse(sessionStorage.getItem(KEY)); } catch (e) { return null; } };
-  App.login = (email) => sessionStorage.setItem(KEY, JSON.stringify({ email, name: email.split("@")[0] }));
+  App.user = () => { try { const u = JSON.parse(sessionStorage.getItem(KEY)); if (!u) return null; if (window.DB) { const f = DB.user(u.id); if (!f || !f.active) { sessionStorage.removeItem(KEY); return null; } return { id: f.id, email: f.email, name: f.name, role: f.role, store_id: f.store_id }; } return u; } catch (e) { return null; } };
+  App.login = (u) => sessionStorage.setItem(KEY, JSON.stringify({ id: u.id, email: u.email, name: u.name, role: u.role }));
   App.logout = () => { sessionStorage.removeItem(KEY); sessionStorage.removeItem(BAG); location.href = "index.html"; };
-  App.guard = () => { if (!App.user()) { location.replace("index.html"); return false; } return true; };
+  App.homeFor = (role) => ({ owner: "owner.html", manager: "manager.html" }[role] || "home.html");
+  /* Route guard: no session → login; wrong role → that role's own home. */
+  App.guard = (role) => {
+    const u = App.user();
+    if (!u) { location.replace("index.html"); return false; }
+    if (role && u.role !== role) { location.replace(App.homeFor(u.role)); return false; }
+    return true;
+  };
   App.bag = () => { try { return JSON.parse(sessionStorage.getItem(BAG)) || []; } catch (e) { return []; } };
-  App.addToBag = (item) => { const b = App.bag(); b.push(item); sessionStorage.setItem(BAG, JSON.stringify(b)); App.paintBag(); };
+  App.setBag = (b) => { sessionStorage.setItem(BAG, JSON.stringify(b)); App.paintBag(); };
+  App.addToBag = (item) => App.setBag(App.bag().concat([item]));
   App.paintBag = () => document.querySelectorAll(".bag-count").forEach((el) => { const n = App.bag().length; el.textContent = n; el.style.display = n ? "grid" : "none"; });
-  App.brand = (slug) => window.BRANDS.find((b) => b.slug === slug);
+  App.scope = () => sessionStorage.getItem("sole_store") || "all";
+  App.setScope = (v) => sessionStorage.setItem("sole_store", v);
+  App.scopeLabel = () => (App.scope() === "all" ? "all stores" : DB.store(App.scope()).name);
+  App.brand = (slug) => DB.brand(slug);
   App.pad = (n) => String(n).padStart(2, "0");
   App.money = (n) => "$" + n.toFixed(2);
   App.esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -44,7 +55,8 @@
     </nav>
     <div class="nav__tools">
       <label class="search" id="navSearch" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="sr">Search brands</span><input id="q" type="search" placeholder="Search brands" autocomplete="off"></label>
-      <span class="who">Hi, ${App.esc(App.user().name)}</span>
+      <label class="storepick" title="Choose which store's stock you see"><span class="sr">Store</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9h18"/></svg><select id="storeSel">${["all"].concat(DB.t().stores.map((x) => x.id)).map((v) => `<option value="${v}" ${String(v) === App.scope() ? "selected" : ""}>${v === "all" ? "All stores" : DB.store(v).name}</option>`).join("")}</select></label>
+      <a class="who" href="orders.html">Hi, ${App.esc(App.user().name)}</a>
       <button class="icon-btn" id="bagBtn" aria-label="Bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bag-count" style="display:none">0</span></button>
       <button class="logout" id="logout">Log out</button>
     </div></div></header>`;
@@ -65,11 +77,30 @@
     <small>Demo store — a static portfolio project. Brand names belong to their owners.<br>Sneaker artwork is illustrated for this demo.</small>
   </div></footer>`;
 
+  /* live refresh: pages register a renderer; it runs when stock changes (this or another tab) or the store changes */
+  App._r = [];
+  App.onRefresh = (f) => App._r.push(f);
+  App.refresh = () => App._r.forEach((f) => f());
+  if (window.DB) DB.onChange(() => App.refresh());
+
+  App.adminMount = (title, sub) => {
+    const u = App.user();
+    document.body.insertAdjacentHTML("afterbegin", `
+    <header class="nav nav--admin"><div class="wrap nav__in">
+      <a class="logo" href="${App.homeFor(u.role)}">S<i>O</i>LE</a><span class="role-badge">${App.esc(title)}</span>
+      <span class="nav__sub">${sub || ""}</span>
+      <div class="nav__tools"><span class="who">${App.esc(u.name)}</span><button class="logout" id="resetDb" title="Restore the original dummy data">Reset demo data</button><button class="logout" id="logout">Log out</button></div>
+    </div></header>`);
+    document.getElementById("logout").onclick = App.logout;
+    document.getElementById("resetDb").onclick = () => { if (confirm("Reset all demo data (users, stock, orders) to the original seed?")) { DB.reset(); location.reload(); } };
+  };
+
   App.mount = (active) => {
     document.body.insertAdjacentHTML("afterbegin", App.nav(active));
     document.body.insertAdjacentHTML("beforeend", App.footer());
     document.getElementById("logout").onclick = App.logout;
-    document.getElementById("bagBtn").onclick = () => { const n = App.bag().length; App.toast(n ? `${n} pair${n > 1 ? "s" : ""} in your bag` : "Your bag is empty"); };
+    document.getElementById("bagBtn").onclick = () => (location.href = "bag.html");
+    document.getElementById("storeSel").onchange = (e) => { App.setScope(e.target.value); App.refresh(); };
     document.getElementById("newsletter").onsubmit = (e) => { e.preventDefault(); e.target.reset(); App.toast("Thanks — we'll be in touch."); };
     App.paintBag();
   };

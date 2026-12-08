@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SOLE — Sign in</title>
 <link rel="preload" href="assets/fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/admin.css">
 </head>
 <body>
 <main class="login">
@@ -21,7 +21,16 @@
         <div class="field" id="fPw"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" placeholder="At least 6 characters"><button class="pw-toggle" type="button" id="toggle">Show</button><div class="err" aria-live="polite"></div></div>
         <div class="form-err" id="formErr" role="alert"></div>
         <button class="btn-black" type="submit" id="submit">Sign in</button>
-        <p class="demo">Demo access — use <b id="fill">demo@sole.com / sole123</b> or any valid email with a 6+ character password.</p>
+        <div class="demo" id="demo">
+          <b class="demo__h">Demo accounts <small>(click to fill)</small></b>
+          <button type="button" class="cred" data-e="demo@sole.com" data-p="sole123"><i>Customer</i> demo@sole.com <em>sole123</em></button>
+          <button type="button" class="cred" data-e="owner1@sole.com" data-p="owner123"><i>Owner</i> owner1@sole.com · Nike, Jordan, Converse, UA <em>owner123</em></button>
+          <button type="button" class="cred" data-e="owner2@sole.com" data-p="owner123"><i>Owner</i> owner2@sole.com · Adidas, Puma, Reebok, Fila <em>owner123</em></button>
+          <button type="button" class="cred" data-e="manager1@sole.com" data-p="manager123"><i>Manager</i> manager1@sole.com · Downtown <em>manager123</em></button>
+          <button type="button" class="cred" data-e="manager2@sole.com" data-p="manager123"><i>Manager</i> manager2@sole.com · Mall <em>manager123</em></button>
+          <button type="button" class="cred" data-e="manager3@sole.com" data-p="manager123"><i>Manager</i> manager3@sole.com · Airport <em>manager123</em></button>
+          <small>More owners: owner3–owner6@sole.com / owner123. Any other valid email + 6+ chars creates a customer.</small>
+        </div>
       </form>
     </div>
   </section>
@@ -38,6 +47,7 @@
 
 <script src="assets/js/vendor/gsap.min.js"></script>
 <script src="assets/js/data.js"></script>
+<script src="assets/js/db.js"></script>
 <script src="assets/js/app.js"></script>
 <script src="assets/js/login.js"></script>
 </body>

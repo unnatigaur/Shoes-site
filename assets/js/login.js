@@ -1,5 +1,5 @@
 (function () {
-  if (App.user()) { location.replace("home.html"); return; }
+  const cur = App.user(); if (cur) { location.replace(App.homeFor(cur.role)); return; }
   const $ = (id) => document.getElementById(id);
   $("star").innerHTML = App.starburst(24);
   $("archImg").src = HERO.loginArch; $("pillImg").src = HERO.loginPill;
@@ -34,7 +34,7 @@
   const valid = (e) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e);
 
   $("toggle").onclick = () => { const p = $("pw"); const show = p.type === "password"; p.type = show ? "text" : "password"; $("toggle").textContent = show ? "Hide" : "Show"; };
-  $("fill").onclick = () => { $("email").value = "demo@sole.com"; $("pw").value = "sole123"; setErr("fEmail"); setErr("fPw"); $("formErr").textContent = ""; $("pw").focus(); };
+  document.querySelectorAll(".cred").forEach((b) => (b.onclick = () => { $("email").value = b.dataset.e; $("pw").value = b.dataset.p; setErr("fEmail"); setErr("fPw"); $("formErr").textContent = ""; $("pw").focus(); }));
   ["email", "pw"].forEach((id) => $(id).addEventListener("input", () => { setErr(id === "email" ? "fEmail" : "fPw"); $("formErr").textContent = ""; }));
 
   $("form").addEventListener("submit", (ev) => {
@@ -46,13 +46,12 @@
     if (!pw) { setErr("fPw", "Please enter your password."); bad = true; }
     else if (pw.length < 6) { setErr("fPw", "Password must be at least 6 characters."); bad = true; } else setErr("fPw");
     if (bad) { $("formErr").textContent = "Check the highlighted fields."; shake(); return; }
-    // Hardcoded demo: the demo account must use its password; any other valid email is accepted.
-    if (email.toLowerCase() === "demo@sole.com" && pw !== "sole123") { $("formErr").textContent = "Wrong password for the demo account."; setErr("fPw", "Hint: sole123"); shake(); return; }
-
-    App.login(email);
+    let user;
+    try { user = DB.authenticate(email, pw); } catch (e) { $("formErr").textContent = e.userMessage || "Sign-in failed."; shake(); return; }
+    App.login(user); const dest = App.homeFor(user.role);
     $("submit").disabled = true; $("submit").textContent = "Signing in…";
-    if (reduce) { location.href = "home.html"; return; }
-    gsap.timeline({ onComplete: () => (location.href = "home.html") })
+    if (reduce) { location.href = dest; return; }
+    gsap.timeline({ onComplete: () => (location.href = dest) })
       .to("#curtain", { y: 0, duration: .8, ease: "power4.inOut" })
       .to("#curtain span", { opacity: 1, y: -6, duration: .4 }, "-=.2")
       .to({}, { duration: .35 });
